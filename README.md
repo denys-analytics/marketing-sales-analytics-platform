@@ -10,6 +10,20 @@ This project simulates a real-world business analytics environment where raw CRM
 
 The platform integrates marketing, sales, and customer analytics into a single analytical workflow, helping stakeholders make data-driven decisions based on measurable business outcomes.
 
+## Key Project Results
+
+✅ Built 50+ business KPIs
+
+✅ Developed customer acquisition and conversion analytics
+
+✅ Implemented ARIMA & SARIMA forecasting models
+
+✅ Created unit economics framework (CAC, CLTV, GP, CM)
+
+✅ Built executive dashboard in Dash & Plotly
+
+✅ Simulated growth initiatives using HADI methodology
+
 ---
 
 # 🎯 Business Problem
