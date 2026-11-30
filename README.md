@@ -2,16 +2,92 @@
   <img src="cover-marketing-sales-analytics.png" alt="Marketing & Sales Analytics Platform" />
 </p>
 
-# 📘 Marketing & Sales Analytics Platform 
-A complete analytical system designed for CRM, marketing, and sales performance analysis.
-The project processes raw CRM datasets, cleans and transforms them, performs descriptive analytics, evaluates campaign and sales efficiency, analyzes geographic and language‑level patterns, builds unit economics, tests HADI growth hypotheses, and generates machine‑learning forecasts.
-Finally, the project includes a full interactive dashboard for business decision‑making.
+# 📊 Marketing & Sales Analytics Platform
 
-Architecture is modular and allows extending the system with new datasets, analytical modules, or machine‑learning models.
+**End-to-End Analytics Solution for CRM, Marketing, Sales Performance, Forecasting, and Business Decision Support.**
 
-## 📸 Dashboard Preview
+This project simulates a real-world business analytics environment where raw CRM data is transformed into actionable insights through data cleaning, KPI monitoring, sales funnel analysis, unit economics, forecasting, and interactive dashboards.
 
-Here are several key views from the interactive Dash dashboard:
+The platform integrates marketing, sales, and customer analytics into a single analytical workflow, helping stakeholders make data-driven decisions based on measurable business outcomes.
+
+---
+
+# 🎯 Business Problem
+
+Organizations often collect large amounts of CRM data but struggle to transform it into actionable business insights.
+
+This project addresses key business questions:
+
+- Which acquisition channels generate the highest ROI?
+- What factors influence conversion rates?
+- Which customer segments are most profitable?
+- How can customer acquisition costs be optimized?
+- Which products generate the highest revenue?
+- What revenue trends can be expected in the future?
+- Which growth initiatives should be prioritized?
+
+---
+
+# 🚀 Business Impact
+
+The project demonstrates how analytics can support strategic decision-making by:
+
+✅ Identifying top-performing marketing channels
+
+✅ Measuring sales team effectiveness
+
+✅ Detecting conversion bottlenecks in the sales funnel
+
+✅ Improving customer acquisition efficiency
+
+✅ Evaluating product profitability
+
+✅ Forecasting future revenue trends
+
+✅ Testing business growth initiatives before implementation
+
+---
+
+# 🛠 Technology Stack
+
+### Data Processing & Analysis
+
+- Python
+- Pandas
+- NumPy
+
+### Data Visualization
+
+- Plotly
+- Dash
+- Matplotlib
+- Seaborn
+
+### Forecasting
+
+- ARIMA
+- SARIMA
+- Statsmodels
+
+### Business Analytics
+
+- CRM Analytics
+- Funnel Analysis
+- Unit Economics
+- Marketing Attribution
+- Customer Segmentation
+- HADI Framework
+
+### Development Environment
+
+- Jupyter Notebook
+- VS Code
+
+---
+
+# 📸 Dashboard Preview
+
+Here are several screenshots from the interactive Dash dashboard.
 
 <p align="center">
   <img src="reports/18.png" alt="Revenue jump by Scenario (TOTAL)" width="600" />
@@ -33,179 +109,280 @@ Here are several key views from the interactive Dash dashboard:
   <img src="reports/16.png" alt="Unit Economics Metrics Diagram" width="600" />
 </p>
 
-## 📁 Project Structure
+---
 
-analytics_project/  
-   ↓  
-data/  
-   ↓  
-Calls (CRM).xlsx  
-   ↓  
-Contacts (CRM).xlsx  
-   ↓  
-Deals (CRM).xlsx  
-   ↓  
-Spend (CRM).xlsx  
-   ↓  
-city_coords_full.csv  
-   ↓  
-notebooks/  
-   ↓  
-File 01.Data_Cleaning.ipynb  
-   ↓  
-File 02.Descriptive_Statistics_and_Basic_Deals_Analysis.ipynb  
-   ↓  
-File 03.Campaign_Effectiveness_Analysis.ipynb  
-   ↓  
-File 04.Sales_Department_Efficiency_Analysis.ipynb  
-   ↓  
-File 05.Geography_and_German_Level_Analysis.ipynb  
-   ↓  
-File 06.Unit_Economics_and_Growth_Hypotheses.ipynb  
-   ↓  
-File 07.Dashboard.ipynb  
-   ↓  
-reports/  
-   ↓  
-screenshots.pdf
+# 📈 Key Metrics Tracked
 
-## 🚀 Project Overview
+| Category | Metrics |
+|-----------|-----------|
+| Sales | Revenue, Deals, Conversion Rate |
+| Marketing | CAC, Cost per Lead, Source Efficiency |
+| Customer | AOV, CLTV |
+| Operations | Manager Performance, Deal Duration |
+| Product | Revenue by Product, Product Mix |
+| Unit Economics | GP, CM, CAC Payback |
+| Forecasting | Trend, Seasonality, Growth Scenarios |
 
-### 🔹 Raw Data
-The project begins with four raw CRM datasets: Calls, Contacts, Deals, Spend.
-These files contain duplicates, missing values, inconsistent formats, and non‑informative CRM fields.
+---
 
-### 🔹 Cleaning & Preprocessing
-Performed in File 01.Data_Cleaning.ipynb:
+# 📂 Project Structure
 
-- Removed duplicates
+```text
+analytics_project/
+│
+├── data/
+│   ├── Calls (CRM).xlsx
+│   ├── Contacts (CRM).xlsx
+│   ├── Deals (CRM).xlsx
+│   ├── Spend (CRM).xlsx
+│   └── city_coords_full.csv
+│
+├── notebooks/
+│   ├── 01.Data_Cleaning.ipynb
+│   ├── 02.Descriptive_Statistics_and_Basic_Deals_Analysis.ipynb
+│   ├── 03.Campaign_Effectiveness_Analysis.ipynb
+│   ├── 04.Sales_Department_Efficiency_Analysis.ipynb
+│   ├── 05.Geography_and_German_Level_Analysis.ipynb
+│   ├── 06.Unit_Economics_and_Growth_Hypotheses.ipynb
+│   └── 07.Dashboard.ipynb
+│
+├── reports/
+│   └── screenshots.pdf
+│
+└── README.md
+```
 
-- Dropped irrelevant CRM columns
+---
 
-- Cleaned missing values
+# 🔹 Data Cleaning & Preparation
 
-- Normalized dates, numbers, and categories
+The analytical workflow begins with four raw CRM datasets:
 
-- Produced clean datasets for analysis
+- Calls
+- Contacts
+- Deals
+- Marketing Spend
 
-### 🔹 Descriptive Analytics (EDA)
-Performed in File 02:
+Data preparation includes:
 
-- Summary statistics (mean, median, mode, range)
+- Duplicate removal
+- Missing value handling
+- Data type corrections
+- Category normalization
+- Date standardization
+- Removal of non-informative CRM fields
 
-- Distribution analysis
+The output is a fully cleaned analytical dataset ready for business analysis.
 
+---
+
+# 🔍 Exploratory Data Analysis (EDA)
+
+Performed in **02.Descriptive_Statistics_and_Basic_Deals_Analysis.ipynb**
+
+Key analyses include:
+
+- Summary statistics
+- Revenue distributions
+- Conversion analysis
 - Outlier detection
+- Product mix analysis
+- Deal stage analysis
+- Source performance overview
 
-- Categorical analysis (Stage, Product, Payment Type, Source)
+---
 
-### 🔹 Time‑Series Analysis
-Performed in File 02:
+# 📣 Marketing Performance Analysis
 
-- Monthly deal creation trend
+Performed in **03.Campaign_Effectiveness_Analysis.ipynb**
 
-- Correlation between calls and deals
+Main objectives:
 
-- Deal closing duration analysis
+- Evaluate campaign efficiency
+- Measure acquisition channel performance
+- Compare paid vs organic sources
+- Analyze budget allocation effectiveness
 
-### 🔹 Campaign & Source Analysis
-Performed in File 03:
+Metrics:
 
-- CR, Revenue, AOV per campaign
+- Conversion Rate (CR)
+- Revenue
+- Average Order Value (AOV)
+- Cost per Acquisition (CAC)
 
-- Source efficiency (Facebook, Google, Organic)
+---
 
-- Identification of high‑CR and low‑CR sources
+# 👨‍💼 Sales Department Analytics
 
-- Budget optimization insights
+Performed in **04.Sales_Department_Efficiency_Analysis.ipynb**
 
-### 🔹 Sales Department Analysis
-Performed in File 04:
+Analysis includes:
 
-- Manager performance (Deals, Revenue, CR, Duration)
+- Manager rankings
+- Revenue contribution
+- Deal conversion rates
+- Average deal duration
+- Lost deal reason analysis
 
-- Ranking managers
+Examples of analyzed loss reasons:
 
-- Lost reason analysis (Doesn’t Answer, Changed Decision, Duplicate)
+- Doesn't Answer
+- Duplicate
+- Changed Decision
+- No Budget
 
-### 🔹 Payment & Product Analysis
-Performed in File 03:
+---
 
-- Payment type impact
+# 🌍 Geographic & Customer Analysis
 
-- Product performance
+Performed in **05.Geography_and_German_Level_Analysis.ipynb**
 
-- Education type comparison (Morning vs Evening)
+Focus areas:
 
-### 🔹 Geographic & German‑Level Analysis
-Performed in File 05:
+### Geographic Insights
 
-- City performance (Deals, CR, Revenue)
+- Revenue by city
+- Conversion by city
+- Deal volume by region
 
-- German language level segmentation (A0–C2)
+### Customer Segmentation
 
-### 🔹 Unit Economics Model
-Performed in File 06:
+- German language level analysis (A0-C2)
+- Customer segment comparison
+- Conversion rate by segment
 
-- UA, B, T, AOV, APC, CAC, CLTV, CM, GP
+---
 
-- Product profitability insights
+# 💰 Unit Economics Modeling
 
-- Identification of strongest and weakest segments
+Performed in **06.Unit_Economics_and_Growth_Hypotheses.ipynb**
 
-### 🔹 Machine Learning Forecasting
-Performed in File 06:
+Core metrics:
 
-- ARIMA → trend forecast
+- UA (Users Acquired)
+- B (Buyers)
+- T (Transactions)
+- AOV (Average Order Value)
+- APC (Average Purchase Count)
+- CAC (Customer Acquisition Cost)
+- CLTV (Customer Lifetime Value)
+- GP (Gross Profit)
+- CM (Contribution Margin)
 
-- SARIMA → seasonal forecast
+The model identifies:
 
-- Comparison of stagnation vs natural growth
+- Most profitable products
+- Most profitable acquisition channels
+- Weak-performing segments
+- Opportunities for margin improvement
 
-### 🔹 HADI Growth Hypotheses
-Performed in File 06:
+---
 
-- H1: +10% CR via manager training
+# 📈 Forecasting
 
-- H2: +20% UA via budget increase
+Forecasting models were developed to estimate future revenue trends.
 
-- H3: −15% AC via shutting down zero‑CR sources
+Implemented models:
 
-- H4: +20% CR via German‑level segmentation
+### ARIMA
 
-- H5: +15% APC via follow‑up automation
+Used for trend forecasting and baseline projections.
 
-- Each hypothesis includes: Action, Data, Impact, Test, Decision.
+### SARIMA
 
-- HADI Simulator
+Used for seasonal trend forecasting and scenario analysis.
 
-### 🔹 Interactive Dashboard
-Built in File 07.Dashboard.ipynb:
+Business outcomes:
 
-- KPI Dashboard
+- Revenue forecasting
+- Seasonality detection
+- Growth planning support
+- Risk assessment
 
-- Data Cleaning Overview
+---
 
-- Deals by Month
+# 🧪 HADI Growth Framework
 
-- Sales Department
+The project incorporates a complete HADI methodology:
 
-- Geography & German Level
+**Hypothesis → Action → Data → Insight**
 
+Tested hypotheses include:
+
+### H1
+Increase Conversion Rate by 10% through manager training.
+
+### H2
+Increase user acquisition by 20% through marketing budget expansion.
+
+### H3
+Reduce acquisition costs by shutting down non-performing channels.
+
+### H4
+Improve conversion using German-level customer segmentation.
+
+### H5
+Increase repeat purchases through follow-up automation.
+
+Each hypothesis contains:
+
+- Business hypothesis
+- Expected impact
+- Analytical validation
+- Final recommendation
+
+---
+
+# 📊 Interactive Dashboard
+
+Developed using **Dash** and **Plotly**.
+
+Dashboard modules:
+
+- Executive KPI Overview
+- Sales Funnel Analysis
+- Revenue Monitoring
+- Marketing Performance
+- Product Analytics
+- Manager Analytics
+- Geographic Insights
 - Unit Economics
+- Forecasting Scenarios
 
-- Sales Funnel
+The dashboard is designed for business users and supports real-time exploratory analysis.
 
-Screenshots saved in reports/screenshots.pdf.
+---
 
-### 🛠 How to Use the Project
+# ✨ Project Highlights
 
-You can open and run all notebooks using:
+- End-to-End Analytics Pipeline
+- CRM Data Transformation
+- Marketing Attribution Analysis
+- Customer Segmentation
+- Sales Funnel Analytics
+- Unit Economics Modeling
+- Forecasting (ARIMA / SARIMA)
+- HADI Growth Simulations
+- Executive Dash Dashboard
 
-- Jupyter Notebook  
-- Visual Studio Code (with Python extension)  
-- Google Colab  
+---
 
-No terminal commands are required.
+# ▶️ Getting Started
 
-Simply open any `.ipynb` file from the `notebooks/` folder and run the cells step by step.
+You can run the project using:
+
+- Jupyter Notebook
+- Visual Studio Code
+- Google Colab
+
+Simply open the notebooks located in the `notebooks/` directory and execute them sequentially.
+
+---
+
+# 👤 Author
+
+**Denys Bidiuk**
+
+Data Analytics | Business Intelligence | Product Analytics
+
+Focused on transforming raw business data into actionable insights through analytics, forecasting, and interactive dashboards.
