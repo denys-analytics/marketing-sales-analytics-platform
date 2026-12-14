@@ -397,6 +397,6 @@ Simply open the notebooks located in the `notebooks/` directory and execute them
 
 **Denys Bidiuk**
 
-Data Analytics | Business Intelligence | Product Analytics
+BI Developer & Data Analyst | Power BI, DAX, SQL, Python & ERP/EDI Data Integration | Logistics & Operations Reporting
 
 Focused on transforming raw business data into actionable insights through analytics, forecasting, and interactive dashboards.
